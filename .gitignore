@@ -1,0 +1,18 @@
+bin/
+obj/
+.vs/
+.vscode/
+
+appsettings.json
+appsettings.Development.json
+
+# Bases de datos SQLite o SQL Server Compact
+*.db
+*.sdf
+*.sqlite
+
+# Paquetes NuGet
+*.nupkg
+
+# Logs
+*.log
